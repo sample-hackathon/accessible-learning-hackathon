@@ -1,20 +1,16 @@
-All software applications developed as part of the STEM Games Hackathon shall be released under the MIT License.
+## Open-Source Licensing
 
+All software applications developed as part of the STEM Games Hackathon shall be released under the **MIT License**.
 
-The MIT License permits free use, copying, modification, distribution and further development of the applications for both educational and commercial purposes, subject to preservation of the copyright and licence notices.
+The MIT License permits free use, copying, modification, distribution, and further development of the applications for both educational and commercial purposes, subject to preservation of the copyright and license notices.
 
 Each participating team shall:
 
-- Include a LICENSE file containing the complete MIT License text in its project repository.
+1. Include a `LICENSE` file containing the complete MIT License text in its project repository.
+2. Retain appropriate copyright notices identifying the original contributors.
+3. Publish the complete source code and relevant documentation in a publicly accessible repository.
+4. Acknowledge all third-party libraries, frameworks, datasets, and assets used, and comply with their respective license terms.
+5. Ensure that the submitted application does not contain proprietary components or third-party materials that cannot legally be redistributed under the proposed licensing arrangements.
 
-- Retain appropriate copyright notices identifying the original contributors.
+The objective is to create a reusable collection of accessible mathematics applications that Vidya Sagar, educational institutions, NGOs, and the wider developer community can freely adopt, modify, maintain, and extend.
 
-- Publish the complete source code and relevant documentation in a publicly accessible repository.
-
-- Acknowledge all third-party libraries, frameworks, datasets and assets used, and comply with their respective licence terms.
-
-- Ensure that the submitted application does not contain proprietary components or third-party materials that cannot legally be redistributed under the proposed licensing arrangements.
-
--  The objective is to create a reusable collection of accessible mathematics applications that Vidya Sagar, educational institutions, NGOs and the wider developer community can freely adopt, modify, maintain and extend.
-
-- The licensing and intellectual-property arrangements shall be confirmed by the organizing team before the hackathon is announced.

@@ -1,6 +1,6 @@
 # Organizer and Vidya Sagar Verification Checklist
 
-This repository is a draft prepared from the hackathon proposal. Verify the following before public announcement:
+To be verified
 
 - [ ] Hackathon title and public description approved
 - [ ] Organizing institution and Vidya Sagar roles confirmed
@@ -20,5 +20,3 @@ This repository is a draft prepared from the hackathon proposal. Verify the foll
 - [ ] Code of conduct, child safeguarding and reporting procedure approved
 - [ ] Contact email, registration link and announcement details added
 
-## Notes
-The source proposal contains a proposed timeline with dates but does not explicitly identify the year. Confirm all dates before publishing. This checklist is for internal verification and need not be part of the public-facing repository.

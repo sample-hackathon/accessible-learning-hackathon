@@ -39,8 +39,5 @@ All projects are expected to publish complete source code in a publicly accessib
 
 ## Proposed Timeline
 
-The dates in the source proposal are listed in [RULES.md](RULES.md) as proposed dates and should be confirmed by the organizers before public announcement.
+The dates in the source proposal are listed in [RULES.md](RULES.md) as proposed dates.
 
-## Verification Status
-
-This repository is a draft prepared for organizer and Vidya Sagar review. Details such as dates, submission links, final intellectual-property arrangements and operational procedures should be confirmed before launch.
